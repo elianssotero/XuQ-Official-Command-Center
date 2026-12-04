@@ -2,7 +2,7 @@
 
 ## Product principle
 
-**XûQ Central Command Center** is the private command space for the XûQ ecosystem. It organizes destinations, links, and personal project metadata; it does not replace the administration consoles of connected projects.
+**XûQ Central Command Center** is the private command space for the XûQ ecosystem. It organizes the portfolio, destinations, provider inventory, and its own operational workflows. It does not replace the administration consoles of connected projects.
 
 The Cloudflare Worker, D1 database, package, and user-facing product all follow the single official XûQ Central Command Center identity.
 
@@ -26,6 +26,10 @@ The Cloudflare Worker, D1 database, package, and user-facing product all follow 
 
 All database access is owner-scoped. URLs are limited to HTTP(S). API responses are not cacheable.
 
-## Deliberate exclusions
+## Scope and preservation boundary
 
-No AI provider, payment processing, multi-user administration, external MCP execution, project-system synchronization, or duplicate analytics backend is included.
+This document originally described the deployed portfolio baseline; it is not a complete inventory of the active unified-management feature branch. The Command Center repository retains its existing AI Operations modules, migrations, and UI, including provider foundations, workforce, central-agent/orchestration, task, AI Office, messenger, knowledge, automation, MCP, analytics, monitoring, administration, and security capabilities. Do not delete, hide, or force-move those features solely because the separate `auXQent-AI-Office` repository has overlapping functionality.
+
+The two applications remain separate peers while domain responsibilities, data ownership, navigation, and side-effect authority are reconciled. No silent cross-database writes, duplicate active execution pipelines, paid AI, or external MCP execution are permitted. New or existing capabilities are not considered production-ready until their integrations, authorization, tests, and runtime verification pass.
+
+The current production deployment remains the portfolio baseline described in the deployment runbook. Feature-branch additions are not production functionality until reviewed, merged, separately approved, and deployed.

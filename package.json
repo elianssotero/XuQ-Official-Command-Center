@@ -2,7 +2,7 @@
   "name": "xuq-central-command-center",
   "version": "1.0.0",
   "private": true,
-  "description": "XûQ Central Command Center — private project and shortcut launchpad",
+  "description": "XûQ Central Command Center — unified operations workspace for the XûQ ecosystem",
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
